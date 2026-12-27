@@ -1,0 +1,1 @@
+{"program": "hadamard-open-order", "field": "real", "instance": "4", "value": 4, "claims": "known", "artifact": {"order": 4, "rows": [[1, 1, 1, 1], [1, -1, 1, -1], [1, 1, -1, -1], [1, -1, -1, 1]]}}
